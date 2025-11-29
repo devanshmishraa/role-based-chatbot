@@ -1,0 +1,21 @@
+frontend
+   \/
+login/signup
+   \/
+authentication
+   \/
+authorization
+   \/
+user query
+   \/
+   RAG
+   \/
+Response
+
+1.in the frontend user will login/signup
+2.now user will be authorzed to access the docs based on the user's department
+3.User will query 
+4.Query will go to the specific department docs
+5.RAG 
+6.Output
+
