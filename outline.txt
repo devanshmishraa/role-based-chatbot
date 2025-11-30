@@ -19,3 +19,5 @@ Response
 5.RAG 
 6.Output
 
+Authorization is enforced at the retrieval layer by applying metadata filters (department, allowed_roles) before fetching documents from the vector store.
+
