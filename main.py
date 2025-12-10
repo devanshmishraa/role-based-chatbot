@@ -69,6 +69,10 @@ def require_roles(required_roles: list[str]):
     def role_checker(current_user: User = Depends(get_current_user)):
         user_roles = current_user.roles
 
+        # For C-level if user has this role grant access to all the docs
+        if "C-LEVEL_EMPLOYEE" in user_roles:
+            return current_user
+            
         # Check if user has at least one required role
         if not any(role in user_roles for role in required_roles):
             raise HTTPException(
